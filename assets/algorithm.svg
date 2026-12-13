@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Algorithm — binary tree with one highlighted leaf</title>
+  <defs>
+    <linearGradient id="tile" x2="0" y2="1">
+      <stop stop-color="#32343c"/><stop offset=".48" stop-color="#101116"/><stop offset="1" stop-color="#030406"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".25" y2="1">
+      <stop stop-color="#9a9ca3"/><stop offset=".5" stop-color="#383b42"/><stop offset="1" stop-color="#585961"/>
+    </linearGradient>
+    <linearGradient id="silver" x2=".18" y2="1">
+      <stop stop-color="white"/><stop offset=".56" stop-color="#eceef3"/><stop offset="1" stop-color="#a3abb9"/>
+    </linearGradient>
+    <linearGradient id="mint" x2=".35" y2="1">
+      <stop stop-color="#9ffff5"/><stop offset=".55" stop-color="#3cddcd"/><stop offset="1" stop-color="#069c99"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="118" height="118" rx="28" fill="url(#tile)" stroke="url(#rim)" stroke-width="3"/>
+  <path d="M16 33Q18 14 37 14H91Q108 14 112 31" stroke="#fff" stroke-opacity=".11" stroke-width="2" fill="none"/>
+  <path d="M64 32 40 63 25 94M40 63 55 94M64 32 88 63 73 94" fill="none" stroke="#dce1eb" stroke-width="6.5" stroke-linejoin="round"/>
+  <path d="M88 63 103 94" stroke="#45dacb" stroke-width="6.5"/>
+  <g fill="url(#silver)" stroke="#101217" stroke-width="2">
+    <circle cx="64" cy="32" r="13"/><circle cx="40" cy="63" r="11"/><circle cx="88" cy="63" r="11"/>
+    <circle cx="25" cy="94" r="8.5"/><circle cx="55" cy="94" r="8.5"/><circle cx="73" cy="94" r="8.5"/>
+    <circle cx="103" cy="94" r="12" fill="url(#mint)"/>
+  </g>
+</svg>
